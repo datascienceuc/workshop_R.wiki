@@ -1,1 +1,0 @@
-[Transmisión en vivo vía YouTube](https://www.youtube.com/watch?v=q1xN6Xu5W04)
