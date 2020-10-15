@@ -1,4 +1,4 @@
-### Workshop Manipulación de Datos con R
+## Bienvenida
 
 [Presentación](https://workshop2020.netlify.app/#1)
 
