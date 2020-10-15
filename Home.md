@@ -8,7 +8,26 @@
 
 Para descargar las bases de datos con las que trabajaremos hoy, tendrá que hacer click en `Code`
 
+## Preparación de las librerías
+
+En la consola de `R Studio` tendrán que escribir las siguiente línea de código.
+
+> **install.packages("tidyverse")**
+
+En caso de presentar algún problema en su computador, puede instalar de forma individual cada uno de los paquetes.
+
+`dplyr`: manipulación general de datos.
+`ggplot2`: visualización de datos.
+`readxl`: lectura de ficheros Excel.
+`tidyr`: transformación de formatos.
+`readr`: importación de datos.
+`purrr`: programación funcional.
+`tibble`:formatos tibbles.
+`stringr`: expresiones regulares.
+`forcats`: manipulación de factores.
+
 ## Comparte nuestra transmisión en vivo:
 [YouTube Live](https://www.youtube.com/watch?v=q1xN6Xu5W04)
 
 ![Alt Text](https://media.giphy.com/media/8ANczJHIUEvhcV0jAC/giphy.gif)
+
