@@ -10,7 +10,7 @@ Para descargar las bases de datos con las que trabajaremos hoy, tendrá que hace
 
 ## Preparación de las librerías
 
-En la consola de `R Studio` tendrá que escribir las siguiente línea de código. En caso de tener ya instalada la librería, omitir el paso.
+En la consola de `R Studio` tendrá que escribir las siguiente línea de código. 
 
 > **install.packages("tidyverse")**
 
