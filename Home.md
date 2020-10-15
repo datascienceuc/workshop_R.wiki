@@ -2,7 +2,7 @@
 
 ## Bienvenida
 
-[Presentación](https://workshop2020.netlify.app/#1)
+La presentación será subida en el instante del evento.
 
 ## Instrucciones para la participación
 
