@@ -16,15 +16,15 @@ En la consola de `R Studio` tendrán que escribir las siguiente línea de códig
 
 En caso de presentar algún problema en su computador, puede instalar de forma individual cada uno de los paquetes.
 
-`dplyr`: manipulación general de datos.
-`ggplot2`: visualización de datos.
-`readxl`: lectura de ficheros Excel.
-`tidyr`: transformación de formatos.
-`readr`: importación de datos.
-`purrr`: programación funcional.
-`tibble`:formatos tibbles.
-`stringr`: expresiones regulares.
-`forcats`: manipulación de factores.
+**`dplyr`**: manipulación general de datos.
+**`ggplot2`**: visualización de datos.
+**`readxl`**: lectura de ficheros Excel.
+**`tidyr`**: transformación de formatos.
+**`readr`**: importación de datos.
+**`purrr`**: programación funcional.
+**`tibble`**: formatos tibbles.
+**`stringr`**: expresiones regulares.
+**`forcats`**: manipulación de factores.
 
 ## Comparte nuestra transmisión en vivo:
 [YouTube Live](https://www.youtube.com/watch?v=q1xN6Xu5W04)
