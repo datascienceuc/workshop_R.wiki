@@ -6,7 +6,9 @@
 
 ## Descarga bases de datos
 
-Para descargar las bases de datos con las que trabajaremos hoy, tendrá que hacer click en `Code`
+Para descargar las bases de datos con las que trabajaremos hoy, tendrá que hacer click en `Code`. 
+
+También puede descargarlas en nuestro repositorio de [Google Drive](https://drive.google.com/drive/folders/1vQuRyFSVSRZOZeyKCoj-Jnw1Z-M8llKL?usp=sharing)
 
 ## Preparación de las librerías
 
@@ -31,3 +33,11 @@ En caso de presentar algún problema en su computador, puede instalar de forma i
 
 ![Alt Text](https://media.giphy.com/media/8ANczJHIUEvhcV0jAC/giphy.gif)
 
+## Organizan:
+* [Facultad de Matemáticas UC](http://www.mat.uc.cl)
+* [Magíster en Estadística](http://www.mat.uc.cl/me.html)
+* [Diplomado en Data Science](http://educacioncontinua.uc.cl/36756-ficha-diplomado-en-data-science)
+* [Diplomado en Estadística](http://educacioncontinua.uc.cl/36762-ficha-diplomado-en-estadistica-mencion-metodos-estadisticos)
+
+<img src="https://i.ytimg.com/vi/2j1tsDT8uPk/maxresdefault.jpg" width="400" height="200">
+<img src="https://pbs.twimg.com/profile_images/930500627536535554/ntIjT7gU.jpg" width="210" height="200">
