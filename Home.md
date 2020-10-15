@@ -4,6 +4,13 @@
 
 [Presentación](https://workshop2020.netlify.app/#1)
 
+## Instrucciones para la participación
+
+1. Se solicita prestar atención a su audio por streaming. Evitar prender su micrófono.
+2. Si tiene dificultad con la programación de alguna línea de código, informar por el chat.
+3. Puede aportar con su código en el chat si es que alguien presenta algún problema. Entre todas las personas nos ayudamos.
+4. Si desea, puede trabajar directamente desde [R Studio Cloud](https://rstudio.cloud), registrándose con `Google` o `GitHub`.
+
 ## Descarga bases de datos
 
 Para descargar las bases de datos con las que trabajaremos hoy, tendrá que hacer click en `Code`. 
