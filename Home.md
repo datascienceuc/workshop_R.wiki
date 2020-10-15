@@ -39,5 +39,10 @@ En caso de presentar algún problema en su computador, puede instalar de forma i
 * [Diplomado en Data Science](http://educacioncontinua.uc.cl/36756-ficha-diplomado-en-data-science)
 * [Diplomado en Estadística](http://educacioncontinua.uc.cl/36762-ficha-diplomado-en-estadistica-mencion-metodos-estadisticos)
 
-<img src="https://i.ytimg.com/vi/2j1tsDT8uPk/maxresdefault.jpg" width="400" height="200">
-<img src="https://pbs.twimg.com/profile_images/930500627536535554/ntIjT7gU.jpg" width="210" height="200">
+<img src="https://i.ytimg.com/vi/2j1tsDT8uPk/maxresdefault.jpg" width="370" height="200">
+
+<img src="https://pbs.twimg.com/profile_images/930500627536535554/ntIjT7gU.jpg" width="200" height="200">
+
+<img src="https://lh3.googleusercontent.com/proxy/o9enUo0ZM6y46lO7dWyu9eFn_pcD5GHEiu7UWjOfmGoJArc8zwCkjivH-UV9X4OTca0qr6a4D0rua5Xw28pFYQ4mwj10dC6t1_Gke4ZWllZ5E3U" width="200" height="200">
+
+<img src="https://midas.mat.uc.cl/img/logobnp_en.svg" width="250" height="200">
