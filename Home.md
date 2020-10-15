@@ -3,3 +3,5 @@
 [Presentación](https://workshop2020.netlify.app/#1)
 
 Para descargar las bases de datos con las que trabajaremos hoy, tendrá que hacer click en `Code`
+
+[YouTube Live](https://www.youtube.com/watch?v=q1xN6Xu5W04)
