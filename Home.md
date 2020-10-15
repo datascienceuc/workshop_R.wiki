@@ -1,3 +1,5 @@
 ### Workshop Manipulación de Datos con R
 
 [Presentación](https://workshop2020.netlify.app/#1)
+
+Para descargar las bases de datos con las que trabajaremos hoy, tendrá que hacer click en `Code`
